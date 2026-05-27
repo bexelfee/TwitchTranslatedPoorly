@@ -15,7 +15,7 @@ If this is useful please consider giving me a job :) Or if you can’t, I’d re
 
 ### DeepL
 
-[DeepL](https://www.deepl.com/) is the easiest option, it just requires a DeepL account.
+[DeepL](https://www.deepl.com/) is the easiest option, it just requires a DeepL account (note you need an API Developer account, not a Translate account). 
 
 You can use:
 
