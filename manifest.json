@@ -1,0 +1,46 @@
+{
+    "manifest_version": 3,
+    "name": "Poorly Translated Twitch",
+    "version": "1.0.2",
+    "description": "Translates Twitch chat (badly) using a local LibreTranslate instance or DeepL API. Desktop browser only.",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "*://*.twitch.tv/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*",
+        "https://localhost/*",
+        "https://127.0.0.1/*",
+        "https://api-free.deepl.com/*",
+        "https://api.deepl.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.twitch.tv/*"
+            ],
+            "js": [
+                "src/loader.js"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "src/*.js",
+                "src/clients/*.js",
+                "src/constants/*.js",
+                "src/dom/*.js",
+                "src/ui/*.js"
+            ],
+            "matches": [
+                "*://*.twitch.tv/*"
+            ]
+        }
+    ]
+}
