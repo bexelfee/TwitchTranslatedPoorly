@@ -1,7 +1,7 @@
 // src/constants/strings.js
 export const STRINGS = {
     UI_DISMISS_BUTTON: "Dismiss",
-    BUG_REPORT_URL: 'https://github.com/bexelfee/twitch-translated-poorly/issues',
+    BUG_REPORT_URL: 'https://github.com/bexelfee/TwitchTranslatedPoorly/issues',
 
     // Colours
     TWITCH_PURPLE: '#9147ff',

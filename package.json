@@ -1,6 +1,6 @@
 {
-  "name": "twitchtranslate",
-  "version": "1.0.2",
+  "name": "twitch-translated-poorly",
+  "version": "1.0.3",
   "main": "background.js",
   "type": "module",
   "scripts": {

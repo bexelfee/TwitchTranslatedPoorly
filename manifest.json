@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
-    "name": "Poorly Translated Twitch",
-    "version": "1.0.2",
+    "name": "Twitch Translated Poorly",
+    "version": "1.0.3",
     "description": "Translates Twitch chat (badly) using a local LibreTranslate instance or DeepL API. Desktop browser only.",
     "permissions": [
         "storage"

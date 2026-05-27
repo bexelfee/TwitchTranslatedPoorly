@@ -2,7 +2,7 @@
 
 Effective date: May 26, 2026
 
-Poorly Translated Twitch is provided as-is for personal use with Twitch chat translation.
+Twitch Translated Poorly is provided as-is for personal use with Twitch chat translation.
 
 ## Your Responsibilities
 

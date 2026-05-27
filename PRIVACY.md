@@ -2,7 +2,7 @@
 
 Effective date: May 25, 2026
 
-Poorly Translated Twitch is a Chrome extension that translates Twitch chat messages in the browser using the translation provider selected by the user.
+Twitch Translated Poorly is a Chrome extension that translates Twitch chat messages in the browser using the translation provider selected by the user.
 
 ## Data Handled by the Extension
 

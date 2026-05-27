@@ -1,4 +1,4 @@
-# Poorly Translated Twitch
+# Twitch Translated Poorly
 
 Translate twitch in realtime across multiple languages directly in the chat window. 
 
